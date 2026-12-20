@@ -75,4 +75,4 @@ pnpm dev           # 开发模式（热更新）
 
 ## 许可证
 
-MIT（见 [LICENSE](LICENSE)）。参考扩展研究见 docs/reference-research.md（GPL 项目仅作行为借鉴，未复制代码）。
+MITNC-1.0（见 [LICENSE](LICENSE)）。参考扩展研究见 docs/reference-research.md（GPL 项目仅作行为借鉴，未复制代码）。
